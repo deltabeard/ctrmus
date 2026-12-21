@@ -32,7 +32,7 @@ Start: Exit
 I very much welcome a pull request from anyone wanting to contribute! Be it a small spelling mistake, a bug fix or otherwise.
 
 ## Adding features
-Create an issue before you start work so that others know that your considering working on adding a feature or fixing a bug.
+Create an issue before you start work so that others know that you're considering working on adding a feature or fixing a bug.
 
 ## Pull requests
 Please consider the following when making a pull request.
